@@ -1,16 +1,32 @@
-## Hi there 👋
+<h1 align="center">Hey! I'm Aditya 👋</h1>
+<h3 align="center">Full Stack Developer | AI Enthusiast</h3>
 
-<!--
-**ADITYAA-004/ADITYAA-004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🎓 Engineering student
+- 💻 MERN Stack Developer
+- 🤖 Interested in AI & ML
+- 🧠 Problem solver & tech enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Tech Stack
+<p align="center">
+<img src="https://skillicons.dev/icons?i=js,python,cpp,html,css,nodejs,express,mongodb,react,nextjs,git,github,vscode" />
+</p>
+
+---
+
+## 📌 Featured Projects
+- 🔗 AI EdTech Platform
+- 🔗 Jeevan Setu
+- 🔗 URL Shortener
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: (www.linkedin.com/in/
+aditya-raj-singh-693146297)
+
+

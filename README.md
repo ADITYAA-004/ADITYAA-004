@@ -1,4 +1,4 @@
-<h1 align="center">Hey! I'm Aditya 👋</h1>
+<h1 align="center">Hey! I'm Aditya Raj Singh 👋</h1>
 <h3 align="center">Full Stack Developer | AI Enthusiast</h3>
 
 ---
